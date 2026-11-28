@@ -24,7 +24,14 @@ l'environnement de développement est propre.
 -le fichier "testdb_dump.sql" : Sauvegarde générée avec mysqldump.
 -les deux fichiers "capture1_lab1.PNG","capture2_lab1.PNG" : Captures d'écran de l'exécution .
 
-
+## Étapes réalisées
 1. Installation et configuration du serveur MySQL.
 2. Sécurisation de l'installation initiale.
 3. Connexion à la CLI MySQL :
+4. mysql -u root -p
+
+  4-1.Création, modification et interrogation la bases de données"testdb" et ses tables.
+  4-2.Sauvegarde de la base avec "mysqldump" :
+     mysqldump -u root -p nom_base > utilisateur_dump.sql.
+
+
